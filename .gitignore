@@ -1,0 +1,61 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+venv/
+env/
+ENV/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Environment variables
+.env
+.env.local
+
+# Video files (usually large, don't commit to git)
+static/videos/*.mp4
+static/videos/*.mov
+static/videos/*.avi
+static/videos/*.webm
+# Keep the directory structure
+!static/videos/.gitkeep
+
+# Audio files (generated TTS files, don't commit to git)
+static/audio/*.wav
+static/audio/*.mp3
+static/audio/*.ogg
+# Keep the directory structure
+!static/audio/.gitkeep
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
